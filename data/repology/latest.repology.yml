@@ -86,6 +86,17 @@
     - lpchaim@proton.me
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: smartcat
+  visiblename: smartcat
+  version: 2.2.0
+  origversion: null
+  status: newest
+  summary: Integrate large language models into the command line
+  maintainers:
+    - lpchaim@proton.me
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: smartcat
   visiblename: smartcat
