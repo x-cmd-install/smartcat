@@ -46,12 +46,12 @@ Total: **1,320** lines of code across **14** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-20 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last720d | 2024-12-25 | 0 | 0 | 2 | 1 | 10 | 1 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 360d | 2025-12-21 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last720d | 2024-12-26 | 0 | 0 | 2 | 1 | 10 | 1 |
 
 ## Release assets
 
@@ -68,15 +68,6 @@ Total: **1,320** lines of code across **14** files in the top 5 languages.
 | [sc--x86_64-unknown-linux-gnu.tar.gz](https://github.com/efugier/smartcat/releases/download/2.2.0/sc--x86_64-unknown-linux-gnu.tar.gz) | 2.2 MiB | `native/linux/x64/glibc` |
 | [sc--x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/efugier/smartcat/releases/download/2.2.0/sc--x86_64-unknown-linux-gnu.tar.gz.sha256) | 102 B | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/smartcat). **9** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.2.0` | ✅ latest |
-| Nix unstable | `2.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for smartcat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `smartcat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +77,4 @@ Install metadata for smartcat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:43:27Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:57:17Z._
