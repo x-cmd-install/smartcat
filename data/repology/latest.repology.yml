@@ -4,7 +4,7 @@
   binname: smartcat
   visiblename: smartcat
   version: 2.2.0
-  origversion: 2.2.0-1
+  origversion: 2.2.0-2
   status: newest
   summary: Putting a brain behind cat
   licenses:
@@ -26,7 +26,7 @@
   binname: smartcat
   visiblename: smartcat
   version: 2.2.0
-  origversion: 2.2.0-1
+  origversion: 2.2.0-2
   status: newest
   summary: Putting a brain behind cat
   licenses:
@@ -37,7 +37,7 @@
   binname: smartcat
   visiblename: smartcat
   version: 2.2.0
-  origversion: 2.2.0-1
+  origversion: 2.2.0-2
   status: newest
   summary: Putting a brain behind cat
   licenses:
